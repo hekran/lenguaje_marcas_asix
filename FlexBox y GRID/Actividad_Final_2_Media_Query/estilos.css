@@ -13,6 +13,7 @@ header, nav, footer {
 }
 .contenedor {
     width: 100%;
+    max-width: 960px;
     margin: 0 auto;
     background-color: white;
     height: 100%;
@@ -185,6 +186,10 @@ footer a {
     border-radius: 30px;
     box-sizing: border-box;
 }
+section {
+    padding: 0px 30px;
+    box-sizing: border-box;
+}
 hr {
     border: none;
     height: 2px;
@@ -192,7 +197,6 @@ hr {
 }
 .wrap_cont {
     display: grid;
-    flex-direction: column;
     gap: 20px;
     grid-template-columns: 1fr;
 }
@@ -235,9 +239,6 @@ footer {
 ul {
     flex-direction: row;
 }
-.foto {
-    height: 210px;
-}
 nav {
     position: sticky;
     top: 0px;
@@ -268,25 +269,17 @@ footer a {
 }
 }
 @media (min-width: 992px) {
-.contenedor {
-    width: 960px;
-}
+
 .wrap_cont {
     grid-template-columns: repeat(3,1fr);
 }
 
-section {
-    padding-left: 30px;
-}
 .cont_imagen {
     width: 270px;}
 .levantar {
     position: relative;
     bottom: 12px;
     box-shadow: 0px 0px 18px 1px rgba(0, 0, 0, 0.5);
-}
-.foto {
-    width: 280px;
 }
 .comentarios {
 
