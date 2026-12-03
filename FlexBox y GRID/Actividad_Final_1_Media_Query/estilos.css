@@ -1,6 +1,7 @@
 @import url("https://fonts.googleapis.com/css?family=Nunito:300,400,700");
 * {
     font-family: Nunito;
+    box-sizing: border-box;
 }
 header, nav, .copy, .redes {
     background-color: #eee;
@@ -71,6 +72,7 @@ section{
 }
 article {
     position: relative;
+    width: 100%;
 }
 article>img {
     width: 50px;
@@ -111,7 +113,7 @@ article:nth-child(6) {
     height: 60px;
 }
 .redes>img {
-    width: 40px;
+    width: 32px;
 }
 .copy {
     text-align: center;
@@ -133,6 +135,7 @@ body {
 .main {
     display: grid;
     gap: 10px;
+    max-width: 1200px;
     grid-template-columns: 1fr;
     grid-template-areas: 
     "cabecera"
@@ -155,19 +158,42 @@ footer{
 }.copy {
     grid-area: copy;
 }
+
 @media (min-width:600px){
-    header>img {
-    width: 100px;
+header>img {
+    width: 90px;
 }
 h1 {
-    font-size: 2.5em;
-    margin: 0px;
-    margin-top: 20px;
-    color: brown;
+    font-size: 2.2em;
 }
 h2 {
-    margin: 0px;
-    color: green;
+    font-size: 1.6em;
+}
+section{
+    grid-template-columns: 1fr 1fr;
+}
+.redes>img {
+    width: 48px;
+}
+ul {
+    flex-direction: row;
+}
+li {
+    width: auto;
+}
+}
+
+@media (min-width:900px){
+header>img {
+    width: 100px;
+}
+    h1 {
+    font-size: 2.5em;
+}
+h2 {
     font-size: 1.8em;
+}
+section{
+    grid-template-columns: 1fr 1fr 1fr;
 }
 }
