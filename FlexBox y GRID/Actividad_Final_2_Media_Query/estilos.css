@@ -14,6 +14,7 @@ header, nav, footer {
 .contenedor {
     width: 100%;
     max-width: 960px;
+    min-width: 270px;
     margin: 0 auto;
     background-color: white;
     height: 100%;
@@ -23,7 +24,7 @@ h1 {
     margin: 0;
     color: white;
     padding-top: 30px;
-font-size: clamp(1.6rem, 1.2rem + 2vw, 2.6rem);
+    font-size: clamp(1.6rem, 1.2rem + 2vw, 2.6rem);
 }
 .tempo {
     position: absolute;
@@ -83,7 +84,8 @@ a {
     height: 3em;
 }
 nav a:hover {
-    color: #f08a24;  
+    color: #fff;  
+    background-color: #f08a24;
 }
 
 h3 {
@@ -236,6 +238,10 @@ footer {
 }
 
 @media (min-width: 768px) {
+hr {
+    display: none;
+}
+
 ul {
     flex-direction: row;
 }
@@ -282,12 +288,16 @@ footer a {
     box-shadow: 0px 0px 18px 1px rgba(0, 0, 0, 0.5);
 }
 .comentarios {
-
     grid-template-columns: 1fr 1fr 1fr;
 }
-.foto:hover:hover {
+.foto:hover {
     position: relative;
     bottom: 6px;
     box-shadow: 0px 0px 18px 6px rgba(0, 0, 0, 0.5);
 }
+}
+@media print {
+    nav,footer>a {
+        display: none;
+    }
 }
