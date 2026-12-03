@@ -58,6 +58,8 @@ a {
     display: inline-block;
     width: 100%;
     padding: 10px;
+    border-top: 3px solid transparent;
+    border-bottom: 3px solid transparent;
 }
 a:hover {
     color: red;

@@ -290,10 +290,15 @@ footer a {
 .comentarios {
     grid-template-columns: 1fr 1fr 1fr;
 }
+.foto {
+    transition: transform 0.5s ease;
+}
 .foto:hover {
-    position: relative;
-    bottom: 6px;
     box-shadow: 0px 0px 18px 6px rgba(0, 0, 0, 0.5);
+    transform: translatey(-10px); 
+    /*He probado el translate junto con transition 
+    para hacer el movimiento más suave, en lugar de usar relative
+    y luego un bottom de 10px */
 }
 }
 @media print {
