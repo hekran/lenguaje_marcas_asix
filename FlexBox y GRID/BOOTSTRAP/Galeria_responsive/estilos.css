@@ -4,7 +4,6 @@ img {
 }
 body {
     min-width: 360px;
-    max-width: 1400px;
     margin: 0 auto;
     background-color: lightgrey;
 }
@@ -16,4 +15,6 @@ h2, h1 {
     border-radius: 10px;
     padding: 0;
     overflow: hidden;
+    box-shadow: 0px 0px 8px 1px rgba(0, 0, 0, 0.5);
+    background-color: white;
 } 
