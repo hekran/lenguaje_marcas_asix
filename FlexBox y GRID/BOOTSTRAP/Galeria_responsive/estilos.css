@@ -2,6 +2,9 @@ img {
     width: 100%;
     aspect-ratio: 4/3;
 }
+a,p {
+    display: inline-block;
+}
 body {
     min-width: 360px;
     margin: 0 auto;
